@@ -1,0 +1,30 @@
+C:\Users\angel\source\repos\PR bonificacion\bin\Debug\PR bonificacion.exe.config
+C:\Users\angel\source\repos\PR bonificacion\bin\Debug\PR bonificacion.exe
+C:\Users\angel\source\repos\PR bonificacion\bin\Debug\PR bonificacion.pdb
+C:\Users\angel\source\repos\PR bonificacion\obj\Debug\PR bonificacion.csproj.AssemblyReference.cache
+C:\Users\angel\source\repos\PR bonificacion\obj\Debug\PR_bonificacion.Form1.resources
+C:\Users\angel\source\repos\PR bonificacion\obj\Debug\PR_bonificacion.Properties.Resources.resources
+C:\Users\angel\source\repos\PR bonificacion\obj\Debug\PR bonificacion.csproj.GenerateResource.cache
+C:\Users\angel\source\repos\PR bonificacion\obj\Debug\PR bonificacion.csproj.CoreCompileInputs.cache
+C:\Users\angel\source\repos\PR bonificacion\obj\Debug\PR bonificacion.exe
+C:\Users\angel\source\repos\PR bonificacion\obj\Debug\PR bonificacion.pdb
+C:\Users\angel\source\repos\PR bonificacion\obj\Debug\PR bonificacion.exe.config
+C:\Users\angel\source\repos\PR bonificacion falla el calculo\bin\Debug\PR bonificacion.exe.config
+C:\Users\angel\source\repos\PR bonificacion falla el calculo\bin\Debug\PR bonificacion.exe
+C:\Users\angel\source\repos\PR bonificacion falla el calculo\bin\Debug\PR bonificacion.pdb
+C:\Users\angel\source\repos\PR bonificacion falla el calculo\obj\Debug\PR bonificacion.csproj.AssemblyReference.cache
+C:\Users\angel\source\repos\PR bonificacion falla el calculo\obj\Debug\PR bonificacion.exe.config
+C:\Users\angel\source\repos\PR bonificacion falla el calculo\obj\Debug\PR_bonificacion.Form1.resources
+C:\Users\angel\source\repos\PR bonificacion falla el calculo\obj\Debug\PR_bonificacion.Properties.Resources.resources
+C:\Users\angel\source\repos\PR bonificacion falla el calculo\obj\Debug\PR bonificacion.csproj.GenerateResource.cache
+C:\Users\angel\source\repos\PR bonificacion falla el calculo\obj\Debug\PR bonificacion.csproj.CoreCompileInputs.cache
+C:\Users\angel\source\repos\PR bonificacion falla el calculo\obj\Debug\PR bonificacion.exe
+C:\Users\angel\source\repos\PR bonificacion falla el calculo\obj\Debug\PR bonificacion.pdb
+C:\Users\angel\source\repos\PR bonificacion falla el calculo - copia\obj\Debug\PR bonificacion.csproj.AssemblyReference.cache
+C:\Users\angel\source\repos\PR bonificacion falla el calculo - copia\obj\Debug\PR bonificacion.exe.config
+C:\Users\angel\source\repos\PR bonificacion falla el calculo - copia\obj\Debug\PR_bonificacion.Form1.resources
+C:\Users\angel\source\repos\PR bonificacion falla el calculo - copia\obj\Debug\PR_bonificacion.Properties.Resources.resources
+C:\Users\angel\source\repos\PR bonificacion falla el calculo - copia\obj\Debug\PR bonificacion.csproj.GenerateResource.cache
+C:\Users\angel\source\repos\PR bonificacion falla el calculo - copia\obj\Debug\PR bonificacion.csproj.CoreCompileInputs.cache
+C:\Users\angel\source\repos\PR bonificacion falla el calculo - copia\obj\Debug\PR bonificacion.exe
+C:\Users\angel\source\repos\PR bonificacion falla el calculo - copia\obj\Debug\PR bonificacion.pdb
